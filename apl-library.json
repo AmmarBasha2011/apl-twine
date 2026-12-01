@@ -1,0 +1,20 @@
+{
+  "name": "twine",
+  "package": "twine",
+  "version": "1.0.0",
+  "title": "مكتبة twine — نشر الحزم للغة APL",
+  "description": "نشر الحزم. كلمات عربية للغة APL تلف حزمة twine.",
+  "entry": "twine_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "twine"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "twine"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-twine"
+}
